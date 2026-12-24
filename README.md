@@ -1,5 +1,7 @@
 # Legacy Account Manager
 
+**[Download Legacy for Windows or Mac](https://codysimonds65.github.io/LegacyAccountManager-Releases/)** · [Installation help](https://codysimonds65.github.io/LegacyAccountManager-Releases/#install)
+
 Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs or side by side in a grid. Keep your quest route, XP estimates and Global chat beside the game, or pop the tools out onto a second screen.
 
 ## Downloads
@@ -26,7 +28,7 @@ For quest tracking, battle history and Global chat, leave **Settings → Send li
 - **Portable ZIP** — Extract the entire file ending in `-win-x64.zip`, then run `LegacyAccountManager.Desktop.exe` from that folder.
 - **Checksums** — Compare the output of `Get-FileHash -Algorithm SHA256 <downloaded-file>` in PowerShell with the matching line in the checksums file.
 
-Both Windows editions require the Microsoft Edge WebView2 Runtime. GitHub’s automatic source archives contain the files in this distribution repository.
+Both Windows editions require the Microsoft Edge WebView2 Runtime. GitHub’s automatic source archives contain distribution documentation. Use the EXE or platform ZIP to install Legacy.
 
 ### First launch on Windows
 

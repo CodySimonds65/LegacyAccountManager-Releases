@@ -1,0 +1,8 @@
+# Keep automatic release archives focused on distribution documentation.
+/website export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/build.mjs export-ignore
+*.woff2 binary
+*.webp binary
