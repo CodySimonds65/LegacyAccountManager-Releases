@@ -28,7 +28,7 @@
     <div class="bar wrap">
       <a class="brand" href="#home"><img src="compass.svg" width="38" height="38" alt="">Legacy</a>
       <nav aria-label="Main">
-        <a href="#downloads">Downloads</a><a href="#preview">Preview</a><a href="#features">Features</a><a href="#install">Installation</a><a href="#support">Support</a>
+        <a href="#downloads">Downloads</a><a href="#preview">Preview</a><a href="#features">Features</a><a href="#install">Installation</a><a href="#plugins">Plugins</a><a href="#support">Support</a>
       </nav>
       <a class="github" href="{{repo}}/releases"><svg aria-hidden="true"><use href="#github"/></svg>All releases<svg aria-hidden="true"><use href="#external"/></svg></a>
     </div>
@@ -129,7 +129,21 @@
       <details>
         <summary><img src="compass.svg" alt="" width="24" height="24">Launch your first account</summary>
         <p>Choose <b>Add account</b>, name your profile and save it. Leave the sign-in fields blank to sign in through the game. Select <b>Launch accounts</b>, then use tabs or a grid to arrange your games.</p>
-        <p>Leave live game events enabled in Settings for quest updates, battle history and XP tracking. You can add Party Sync and World Atlas from the plugin hub.</p>
+        <p>Leave live game events enabled in Settings for quest updates, battle history and XP tracking. See <a href="#plugins">Plugins</a> to add Party Sync or World Atlas.</p>
+      </details>
+    </section>
+    <section id="plugins" class="section narrow">
+      <h2 class="heading">Community plugins</h2>
+      <p>Open <b>Plugins</b> in Legacy, choose <b>Plugin hub</b> on Windows, then select <b>Install</b> next to a plugin. Legacy checks for reviewed updates automatically.</p>
+      <p class="plugin-links">
+        <a href="https://github.com/CodySimonds65/FourFoldAccountManager-plugin-hub">Community Plugin Hub <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a href="https://github.com/CodySimonds65/FourFoldAccountManager-plugin-template">Plugin Development Template <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </p>
+      <details id="plugin-api">
+        <summary>How do I use the plugin API and publish updates?</summary>
+        <p>Legacy and FourFold share the <a href="https://github.com/CodySimonds65/FourFoldAccountManager/blob/main/PLUGIN_AUTHORS.md">plugin API</a>. The manager provides <code>window.fourfold</code> when your panel opens.</p>
+        <p>Keep the template’s <code>apiVersion</code> at 3 for both managers. For Legacy quests and badges, see <a href="https://github.com/CodySimonds65/FourFoldAccountManager-plugin-template#apiversion">how to use optional API features</a>.</p>
+        <p>To release a change, increase <code>version</code> in <code>plugin.json</code> and <a href="https://github.com/CodySimonds65/FourFoldAccountManager-plugin-hub#update-a-plugin">submit the new commit to the hub</a>. The hub handles distribution after review. Your plugin doesn’t need its own updater.</p>
       </details>
     </section>
     <section id="support" class="section narrow">

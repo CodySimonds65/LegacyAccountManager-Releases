@@ -18,7 +18,7 @@ header{border-bottom:1px solid #987d4c73;background:#141215}
 .brand{gap:10px;font:700 23px Cinzel,Georgia,serif;text-transform:uppercase;color:var(--cream);letter-spacing:.055em}
 .brand img{transition:transform .4s}
 .brand:hover img{transform:rotate(45deg)}
-nav{gap:36px}
+nav{gap:clamp(16px,2.4vw,32px)}
 .github{gap:9px;font-size:13px;border:1px solid #685345;padding:8px 14px;border-radius:6px;background:#271f1e}
 .github:hover{border-color:var(--gold)}
 .github svg:last-child,.details svg,footer svg{width:14px;height:14px}
@@ -67,7 +67,11 @@ h3{font:600 23px Georgia,serif;color:var(--cream);margin:16px 0 10px}
 .features p,.narrow p{font-size:15px;line-height:1.7}
 .narrow p a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .narrow p a:hover{color:white}
-#install .heading,#support .heading{margin-bottom:26px}
+.narrow .heading{margin-bottom:26px}
+#plugins>p{text-align:center}
+.plugin-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 32px;margin:16px 0 24px;font-weight:600}
+.plugin-links svg{width:14px;height:14px}
+@media(max-width:940px){nav a[href="#features"]{display:none}}
 details{background:#241e20;border:1px solid var(--line);border-radius:7px;margin-top:12px;scroll-margin-top:40px}
 details[open]{border-color:#806c4a;padding-bottom:12px}
 summary{display:flex;gap:14px;align-items:center;cursor:pointer;list-style:none;font-weight:570;color:var(--cream);padding:19px 24px}
