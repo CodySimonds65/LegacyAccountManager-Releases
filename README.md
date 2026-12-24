@@ -8,9 +8,9 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 | Platform | Release | Download |
 | --- | --- | --- |
-| Windows x64 | [v0.6.2 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.2) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
-| Mac with Apple silicon | [v0.6.2-beta.3 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.2-beta.3) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/LegacyAccountManager-v0.6.2-beta.3-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/LegacyAccountManager-v0.6.2-beta.3-mac-arm64.zip.sha256) |
-| Mac with Intel | [v0.6.2-beta.3 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.2-beta.3) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/LegacyAccountManager-v0.6.2-beta.3-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/LegacyAccountManager-v0.6.2-beta.3-mac-x64.zip.sha256) |
+| Windows x64 | [v0.6.3 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.3) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
+| Mac with Apple silicon | [v0.6.3-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.3-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.3-beta.1/LegacyAccountManager-v0.6.3-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.3-beta.1/LegacyAccountManager-v0.6.3-beta.1-mac-arm64.zip.sha256) |
+| Mac with Intel | [v0.6.3-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.3-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.3-beta.1/LegacyAccountManager-v0.6.3-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.3-beta.1/LegacyAccountManager-v0.6.3-beta.1-mac-x64.zip.sha256) |
 
 ## Install the Mac beta
 
@@ -20,7 +20,7 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 The beta has an ad hoc signature and has not been notarized by Apple. If [macOS blocks the app](https://support.apple.com/en-us/102445), leave security protections enabled and [report the exact warning](#support). The app may not have created a log yet.
 
-For quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/BETA-TESTING.md) for things to try.
+For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.3-beta.1/BETA-TESTING.md) for things to try.
 
 ## Install on Windows
 
@@ -34,7 +34,7 @@ Both Windows editions require the Microsoft Edge WebView2 Runtime. GitHub’s au
 
 1. Close any older copy of Legacy. Choose **Add account** and name the profile. Leave the username and password blank if you prefer to sign in manually or use Google or Discord.
 2. Assign profiles to slots and choose **Launch accounts**. Each profile keeps its own browser session. For manual sign-in, press **Go** when the game finishes loading.
-3. **Settings → Send live game events to plugins** is on by default for quest progress, battle history and badge-aware XP estimates. If you turned it off, Legacy keeps that choice.
+3. **Settings → Send live game events to plugins** is on by default for the arena counter, quest progress, battle history and badge-aware XP estimates. If you turned it off, Legacy keeps that choice.
 4. Select **Follow active game** in a tool to make it switch accounts with your game tabs. Turn it off to keep that tool on one account.
 
 ## Automatic updates
@@ -46,9 +46,11 @@ Legacy checks for updates at startup by default. When a compatible update is ava
 
 ## Included tools
 
-**Quest Helper** shows objectives, battle checklists and route markers. Open the in-game Quest Log to refresh a missing objective. **XP Tracker** measures earned XP and **XP Calculator** estimates future gains. **Global chat** shows level announcements and counts unread messages.
+**Quest Helper** shows objectives, battle checklists and route markers. Open the in-game Quest Log to refresh a missing objective. **XP Calculator** estimates future gains. **Global chat** shows level announcements and counts unread messages.
 
-On Windows, open the wrench menu and select **Plugin hub**. On Mac, select **Plugins** in the top bar. Choose **Install** beside a plugin to add it. Both versions install Badge Hunter by default. You can disable or remove it. If you removed it on Windows before this release, you may need to remove it once more.
+**XP Tracker** shows XP per hour and your current arena, floor and room. Rooms start at 1 on each floor. Clear **Show arena counter** to hide the counter for all accounts. Legacy remembers this setting.
+
+On Windows, open the wrench menu and select **Plugin hub**. On Mac, select **Plugins** in the top bar. Choose **Install** beside a plugin to add it. Both versions install Badge Hunter by default. You can disable or remove it.
 
 | Plugin | What you can do |
 | --- | --- |
@@ -56,7 +58,7 @@ On Windows, open the wrench menu and select **Plugin hub**. On Mac, select **Plu
 | Badge Hunter | Check badge requirements, unclaimed rewards and progress toward the next tier. Claim rewards in the game. |
 | World Atlas | Explore maps and dungeons, look up quest contacts and show directions in the game. Pop out the map to keep it visible. |
 
-When World Atlas is visible, **Map Global players** requests player locations through the game. Turn it off for manual lookups. Unknown players stay off the map and last-known positions expire after ten minutes.
+When World Atlas is visible, **Map Global players** requests player locations through the game. Turn it off for manual lookups. Players with a known region appear there even when their exact room is unknown. Select **Unplaced** for players with no known region. Last-known positions expire after ten minutes.
 
 ## Community plugins
 
@@ -64,7 +66,7 @@ Browse the [Plugin Hub](https://github.com/CodySimonds65/FourFoldAccountManager-
 
 ## Support
 
-Choose **Settings → Report a bug** on Windows v0.6.2 or Mac v0.6.2-beta.3. You can send a report directly to the Legacy maintainer without a GitHub or Google account.
+Choose **Settings → Report a bug** on Windows or Mac. You can send a report directly to the Legacy maintainer without a GitHub or Google account.
 
 1. Describe what you clicked, what you expected, and what happened. Include the time and time zone if relevant.
 2. Optionally enable **Include diagnostics**. The preview shows the report ID, platform, version, your description and any diagnostics you chose. Diagnostics include system and app versions, counts and recent events. Leave out passwords, codes, player names, chat and other personal details.
