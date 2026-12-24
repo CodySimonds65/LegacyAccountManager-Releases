@@ -6,9 +6,9 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 | Platform | Release | Download |
 | --- | --- | --- |
-| Windows x64 | [v0.6.1 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.1) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
-| Mac with Apple silicon | [v0.6.2-beta.2 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.2-beta.2) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.2/LegacyAccountManager-v0.6.2-beta.2-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.2/LegacyAccountManager-v0.6.2-beta.2-mac-arm64.zip.sha256) |
-| Mac with Intel | [v0.6.2-beta.2 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.2-beta.2) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.2/LegacyAccountManager-v0.6.2-beta.2-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.2/LegacyAccountManager-v0.6.2-beta.2-mac-x64.zip.sha256) |
+| Windows x64 | [v0.6.2 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.2) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
+| Mac with Apple silicon | [v0.6.2-beta.3 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.2-beta.3) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/LegacyAccountManager-v0.6.2-beta.3-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/LegacyAccountManager-v0.6.2-beta.3-mac-arm64.zip.sha256) |
+| Mac with Intel | [v0.6.2-beta.3 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.2-beta.3) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/LegacyAccountManager-v0.6.2-beta.3-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/LegacyAccountManager-v0.6.2-beta.3-mac-x64.zip.sha256) |
 
 ## Install the Mac beta
 
@@ -16,9 +16,9 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 2. Double-click the ZIP in Finder. Drag **Legacy Account Manager.app** into **Applications**, then open it from there.
 3. Choose **Add account**, name your profile and select **Save profile**. Leave the sign-in fields blank to sign in through the game. Select **Launch accounts** and choose **Tabs** or **Grid**.
 
-The beta has an ad hoc signature and has not been notarized by Apple. If [macOS blocks the app](https://support.apple.com/en-us/102445), leave security protections enabled and [report the exact warning](#send-mac-diagnostics). The app may not have created a log yet.
+The beta has an ad hoc signature and has not been notarized by Apple. If [macOS blocks the app](https://support.apple.com/en-us/102445), leave security protections enabled and [report the exact warning](#support). The app may not have created a log yet.
 
-For quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.2/BETA-TESTING.md) for things to try.
+For quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.2-beta.3/BETA-TESTING.md) for things to try.
 
 ## Install on Windows
 
@@ -46,7 +46,7 @@ Legacy checks for updates at startup by default. When a compatible update is ava
 
 **Quest Helper** shows objectives, battle checklists and route markers. Open the in-game Quest Log to refresh a missing objective. **XP Tracker** measures earned XP and **XP Calculator** estimates future gains. **Global chat** shows level announcements and counts unread messages.
 
-On Windows, open the wrench menu and select **Plugin hub**. On Mac, select **Plugins** in the top bar. Choose **Install** beside a plugin to add it. The Mac beta installs Badge Hunter by default.
+On Windows, open the wrench menu and select **Plugin hub**. On Mac, select **Plugins** in the top bar. Choose **Install** beside a plugin to add it. Both versions install Badge Hunter by default. You can disable or remove it. If you removed it on Windows before this release, you may need to remove it once more.
 
 | Plugin | What you can do |
 | --- | --- |
@@ -62,14 +62,14 @@ Browse the [Plugin Hub](https://github.com/CodySimonds65/FourFoldAccountManager-
 
 ## Support
 
-[Report a problem](https://github.com/CodySimonds65/LegacyAccountManager-Releases/issues/new) with your Legacy version, operating system version, steps to reproduce it, what you expected and what happened.
+Choose **Settings → Report a bug** on Windows v0.6.2 or Mac v0.6.2-beta.3. You can send a report directly to the Legacy maintainer without a GitHub or Google account.
 
-### Send Mac diagnostics
+1. Describe what you clicked, what you expected, and what happened. Include the time and time zone if relevant.
+2. Optionally enable **Include diagnostics**. The preview shows the report ID, platform, version, your description and any diagnostics you chose. Diagnostics include system and app versions, counts and recent events. Leave out passwords, codes, player names, chat and other personal details.
+3. Review the preview and choose **Send report** to deliver it to a private Google Drive folder. Keep the report ID for follow-up. If you don't get confirmation, retry without editing the report or choose **Save copy** to keep a local text file.
 
-**GitHub issues and [file attachments](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files) are public.** Legacy saves reports locally and never uploads them automatically. Review the file before sharing. Remove account details and private messages from screenshots. Never share passwords, sign-in codes, profile files or browser data.
+### Mac diagnostics
 
-1. Note when the problem happened, including your time zone. If Legacy crashed, reopen it.
-2. Select **Settings → Save diagnostic report** and save `Legacy-Mac-diagnostics.txt`. The report includes app and system versions, graphics status and recent app events.
-3. Open the file in TextEdit and review it. [Open a GitHub issue](https://github.com/CodySimonds65/LegacyAccountManager-Releases/issues/new), mention whether your Mac uses Apple silicon or Intel, and describe the problem. Drag the reviewed text file into the issue description, wait for the upload to finish, then submit the issue. If you're unsure what to share, submit the issue without a file.
+If Legacy crashed, reopen it before reporting. **Settings → Save diagnostic report** also saves a local text file without submitting anything. If the app won't start, choose **Show diagnostics folder** in the startup error dialog. Alternatively, press **Shift-Command-G** in Finder and enter `~/Library/Application Support/Legacy Account Manager/Diagnostics/`. Review `events.log` and, if needed, `events.log.1`.
 
-**If Legacy won't open**, choose **Show diagnostics folder** in the startup error dialog. Alternatively, press **Shift-Command-G** in Finder and enter `~/Library/Application Support/Legacy Account Manager/Diagnostics/`. Open `events.log` and, if needed, the older `events.log.1` in TextEdit. Copy only the relevant lines around the time of the problem into your issue after reviewing them.
+You can also [open a public GitHub issue](https://github.com/CodySimonds65/LegacyAccountManager-Releases/issues/new). Issues and attachments are public. Keep private reports, browser data and profile files out of issues.
