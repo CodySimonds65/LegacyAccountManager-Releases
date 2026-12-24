@@ -14,6 +14,7 @@
   <link rel="preload" href="hero.webp" as="image" media="(min-width:741px)">
   <link rel="preload" href="hero-sm.webp" as="image" media="(max-width:740px)">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="preview.css">
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -27,15 +28,13 @@
     <div class="bar wrap">
       <a class="brand" href="#home"><img src="compass.svg" width="38" height="38" alt="">Legacy</a>
       <nav aria-label="Main">
-        <a href="#downloads">Downloads</a><a href="#features">Features</a><a href="#install">Installation</a><a href="#support">Support</a>
+        <a href="#downloads">Downloads</a><a href="#preview">Preview</a><a href="#features">Features</a><a href="#install">Installation</a><a href="#support">Support</a>
       </nav>
       <a class="github" href="{{repo}}/releases"><svg aria-hidden="true"><use href="#github"/></svg>All releases<svg aria-hidden="true"><use href="#external"/></svg></a>
     </div>
   </header>
   <main id="home">
     <section class="hero" aria-labelledby="title">
-      <img class="character claire" src="claire.svg" alt="">
-      <img class="character jonas" src="jonas.svg" alt="">
       <h1 id="title"><span>Legacy</span><small>Account Manager</small></h1>
       <p class="intro">Play your <strong>Sacred Seasons</strong> accounts side by side.<br>Track quests, XP and party progress in one place.</p>
       <div id="downloads" class="choices">
@@ -64,6 +63,35 @@
           <div class="details"><a href="#mac-install">Which Mac do I have?</a><a href="{{macNotes}}">Release notes <svg aria-hidden="true"><use href="#external"/></svg></a></div>
         </article>
       </div>
+    </section>
+    <section id="preview" class="section wrap" aria-labelledby="preview-title">
+      <div id="preview-home">
+        <div id="tour">
+          <div class="tour-caption">
+            <h2 id="preview-title">Windows preview</h2>
+            <span>v0.6.2 · Sample profiles</span>
+            <button id="expand-preview" aria-haspopup="dialog" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg>Expand
+            </button>
+            <button id="close-preview" hidden>Close</button>
+          </div>
+          <div class="tour-scroll">
+            <div class="workspace" data-view="tab">
+              <img class="top" alt="" loading="lazy" src="preview/dark-top.png">
+              <img class="profiles" alt="Sample profiles Rowan, Willow, Hazel and Aspen" loading="lazy" src="preview/dark-profiles-0.png">
+              <img class="layout" alt="Legacy workspace with four account tabs" loading="lazy" src="preview/dark-tab-0.png">
+              <img class="tool" alt="Rowan's Quest Helper" loading="lazy" src="preview/dark-quests-0.png">
+              <img class="game" loading="lazy" alt="Shikaakwa town square" src="preview/shikaakwa-players.webp">
+              <img class="game" hidden loading="lazy" alt="A party in battle" src="preview/party-vs-monsters.webp">
+              <img class="game" hidden loading="lazy" alt="A gathering in the arena" src="preview/players-gathered.webp">
+              <img class="game" hidden loading="lazy" alt="Winter celebration" src="preview/christmas-party.webp">
+            </div>
+          </div>
+          <p class="tour-note">Try the account tabs, layout menu, moon and XP or Quests icons. Gameplay uses stills.</p>
+          <span role="status" id="preview-status">Rowan · Quest Helper</span>
+        </div>
+      </div>
+      <dialog id="preview-dialog" aria-label="Expanded client preview"></dialog>
     </section>
     <section id="features" class="section wrap">
       <h2 class="heading">Inside Legacy</h2>
@@ -113,5 +141,6 @@
   <footer><div class="wrap"><a href="#home" class="brand"><img src="compass.svg" width="30" height="30" alt="">Legacy</a>
     <span>Community account manager · Artwork from <a href="https://sacredseason1.com/">Sacred Seasons</a></span><a href="{{repo}}">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a></div></footer>
   <script src="help.js"></script>
+  <script src="preview.js"></script>
 </body>
 </html>

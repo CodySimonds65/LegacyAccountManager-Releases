@@ -1,0 +1,39 @@
+#preview {max-width:1060px;padding-block:16px 20px}
+#tour [hidden],.workspace[data-view="tab"] .grid-only {display:none}
+.tour-caption {display:flex;align-items:center;gap:14px;padding-bottom:12px}
+.tour-caption h2 {font:600 21px Georgia,serif;color:var(--cream)}
+.tour-caption span,.tour-note {font-size:13px;color:#c6b8ab}
+.tour-caption button {display:flex;align-items:center;gap:7px;background:none;color:var(--gold);font:550 14px Inter,system-ui,sans-serif;border:0;cursor:pointer;margin-left:auto;padding:10px 0 10px 12px}
+.tour-caption button:hover {color:var(--cream)}
+.tour-note {margin:12px auto 0;text-align:center}
+#preview-status {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.tour-scroll {overflow:auto;overscroll-behavior:contain;border:1px solid #715b46;border-radius:7px;box-shadow:0 12px 36px #0004}
+.workspace {position:relative;width:100%;aspect-ratio:1440/900;display:grid;grid-template-columns:233fr 892fr 315fr;grid-template-rows:54fr 846fr;background:#1e2022}
+.workspace img {width:100%;height:100%;min-width:0;min-height:0;user-select:none;display:block}
+.workspace .top {grid-column:1/-1}
+.workspace .game,.workspace .spot {position:absolute}
+.workspace .game {object-fit:cover;pointer-events:none}
+.workspace[data-view="grid"] .game {width:29.93%;height:37.33%;left:16.88%;top:17%}
+.workspace[data-view="grid"] .game:nth-of-type(even) {left:47.55%}
+.workspace[data-view="grid"] .game:nth-of-type(n+7) {top:59.55%;height:37.04%}
+.workspace[data-view="tab"] .game {left:16.88%;top:21.67%;width:60.55%;height:74.9%}
+.workspace .spot {padding:0;margin:0;background:none;border:none;cursor:pointer;border-radius:3px}
+.workspace .spot:hover,.workspace .spot:focus-visible {background:#f3bd5d17;outline:2px solid #ffcf81;outline-offset:-2px}
+#preview-dialog {margin:auto;max-height:98dvh;max-width:98vw;width:fit-content;background:transparent;color:var(--body);border:0;padding:0}
+#preview-dialog::backdrop {background:#090608f5}
+#preview-dialog #tour {width:min(96vw,1440px);display:flex;flex-direction:column;max-height:96dvh}
+#preview-dialog .tour-scroll {min-height:0}
+#preview-dialog .workspace {min-width:1080px}
+body:has(#preview-dialog[open]) {overflow:hidden}
+@media(max-width:1060px) {nav {gap:18px}}
+@media(max-width:880px) {.bar{font-size:12px}nav{gap:12px}}
+@media(max-width:740px) {
+  #preview {width:94%}
+  .tour-caption {padding:0 4px 5px;gap:6px}
+  .tour-caption h2 {font-size:18px}
+  .tour-caption span {display:none}
+  .tour-note {font-size:12px;padding:0 12px;text-wrap:balance}
+  #preview-dialog .tour-note {display:none}
+  #preview-home .workspace .spot {pointer-events:none}
+  #preview-home .workspace {cursor:zoom-in}
+}

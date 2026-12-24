@@ -39,8 +39,14 @@ const html = template.replace(/{{(\w+)}}/g, (_, key) => {
   return values[key];
 });
 await mkdir('_site', { recursive: true });
-for (const name of ['hero.webp', 'hero-sm.webp', 'claire.svg', 'jonas.svg', 'style.css', 'compass.svg', 'help.js', 'cinzel.woff2', 'inter.woff2', 'cinzel-LICENSE.txt', 'inter-LICENSE.txt']) {
+for (const name of ['hero.webp', 'hero-sm.webp', 'style.css', 'compass.svg', 'help.js', 'cinzel.woff2', 'inter.woff2', 'cinzel-LICENSE.txt', 'inter-LICENSE.txt']) {
   await cp('website/' + name, '_site/' + name);
 }
+for (const file of ['preview.js','preview.css']) await cp('website/' + file, '_site/' + file);
+await mkdir('_site/preview', {recursive: true});
+const panels = ['top', 'grid', ...['profiles','tab','quests','xp'].flatMap(part => [0,1,2,3].map(n => part + '-' + n))];
+const captures = ['light','dark'].flatMap(mode => panels.map(part => mode + '-' + part + '.png'));
+const scenes = ['shikaakwa-players','party-vs-monsters','players-gathered','christmas-party'].map(name => name + '.webp');
+for (const file of [...captures, ...scenes]) await cp('website/preview/' + file, '_site/preview/' + file);
 await writeFile('_site/index.html', html);
 console.log('Windows', values.winVersion, 'macOS', values.macVersion);
