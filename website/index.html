@@ -141,8 +141,8 @@
       </p>
       <details id="plugin-api">
         <summary>How do I use the plugin API and publish updates?</summary>
-        <p>Legacy and FourFold share the <a href="https://github.com/CodySimonds65/FourFoldAccountManager/blob/main/PLUGIN_AUTHORS.md">plugin API</a>. The manager provides <code>window.fourfold</code> when your panel opens.</p>
-        <p>Keep the template’s <code>apiVersion</code> at 3 for both managers. For Legacy quests and badges, see <a href="https://github.com/CodySimonds65/FourFoldAccountManager-plugin-template#apiversion">how to use optional API features</a>.</p>
+        <p>Start with the <a href="https://github.com/CodySimonds65/FourFoldAccountManager-plugin-template/blob/main/docs/shared.md">shared plugin API</a> for accounts, XP and battles. Both managers provide <code>window.fourfold</code> when your panel opens.</p>
+        <p>See the <a href="https://github.com/CodySimonds65/FourFoldAccountManager-plugin-template/blob/main/docs/legacy.md">Legacy guide</a> for quests, badges and World Atlas, or the <a href="https://github.com/CodySimonds65/FourFoldAccountManager/blob/main/PLUGIN_AUTHORS.md">FourFold guide</a> for FourFold’s profile data and live events.</p>
         <p>To release a change, increase <code>version</code> in <code>plugin.json</code> and <a href="https://github.com/CodySimonds65/FourFoldAccountManager-plugin-hub#update-a-plugin">submit the new commit to the hub</a>. The hub handles distribution after review. Your plugin doesn’t need its own updater.</p>
       </details>
     </section>
