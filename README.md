@@ -8,11 +8,11 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 | Platform | Release | Download |
 | --- | --- | --- |
-| Windows x64 | [v0.6.4 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.4) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
-| Mac with Apple silicon | [v0.6.4-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.4-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.4-beta.1/LegacyAccountManager-v0.6.4-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.4-beta.1/LegacyAccountManager-v0.6.4-beta.1-mac-arm64.zip.sha256) |
-| Mac with Intel | [v0.6.4-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.4-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.4-beta.1/LegacyAccountManager-v0.6.4-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.4-beta.1/LegacyAccountManager-v0.6.4-beta.1-mac-x64.zip.sha256) |
+| Windows x64 | [v0.6.5 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.5) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
+| Mac with Apple silicon | [v0.6.5-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.5-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/LegacyAccountManager-v0.6.5-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/LegacyAccountManager-v0.6.5-beta.1-mac-arm64.zip.sha256) |
+| Mac with Intel | [v0.6.5-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.5-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/LegacyAccountManager-v0.6.5-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/LegacyAccountManager-v0.6.5-beta.1-mac-x64.zip.sha256) |
 
-With live game events enabled, Badge Hunter checks progress after arena clears and every 30 seconds for each signed-in account. Quest Helper keeps your place in the list when new game data arrives.
+Quest Helper now follows Rosie's Map clues to the hidden contacts and fights. Underworld portal rings line up with the portal lights, and auto-select skips arena quests. You can still choose them manually.
 
 ## Install the Mac beta
 
@@ -22,7 +22,7 @@ With live game events enabled, Badge Hunter checks progress after arena clears a
 
 The beta has an ad hoc signature and has not been notarized by Apple. If [macOS blocks the app](https://support.apple.com/en-us/102445), leave security protections enabled and [report the exact warning](#support). The app may not have created a log yet.
 
-For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.4-beta.1/BETA-TESTING.md) for things to try.
+For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/BETA-TESTING.md) for things to try.
 
 ## Install on Windows
 
@@ -57,7 +57,7 @@ On Windows, open the wrench menu and select **Plugin hub**. On Mac, select **Plu
 | Plugin | What you can do |
 | --- | --- |
 | Party Sync | Compare each open account’s map, dungeon floor and battle credit. |
-| Badge Hunter | Check badge requirements, unclaimed rewards and progress toward the next tier. Claim rewards in the game. |
+| Badge Hunter | Check requirements and unclaimed rewards. With live events enabled, progress refreshes after arena clears and every 30 seconds. Claim rewards in the game. |
 | World Atlas | Explore maps and dungeons, look up quest contacts and show directions in the game. Pop out the map to keep it visible. |
 
 When World Atlas is visible, **Map Global players** requests player locations through the game. Turn it off for manual lookups. Players with a known region appear there even when their exact room is unknown. Select **Unplaced** for players with no known region. Last-known positions expire after ten minutes.
