@@ -16,7 +16,7 @@ Both editions require the Microsoft Edge WebView2 Runtime. GitHub’s automatic 
 
 1. Close any older copy of Legacy. Choose **Add account** and name the profile. Leave the username and password blank if you prefer to sign in manually or use Google or Discord.
 2. Assign profiles to slots and choose **Launch accounts**. Each profile keeps its own browser session. For manual sign-in, press **Go** when the game finishes loading.
-3. In **Settings**, enable **Send live game events to plugins** for automatic journal sync, battle tracking and badge-aware XP estimates.
+3. **Settings → Send live game events to plugins** is on by default for quest progress, battle history and badge-aware XP estimates. If you turned it off, Legacy keeps that choice.
 4. Select **Follow active game** in a tool to make it switch accounts with your game tabs. Turn it off to keep that tool on one account.
 
 ## Included tools
