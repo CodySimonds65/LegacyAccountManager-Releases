@@ -8,11 +8,11 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 | Platform | Release | Download |
 | --- | --- | --- |
-| Windows x64 | [v0.6.5 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.5) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
-| Mac with Apple silicon | [v0.6.5-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.5-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/LegacyAccountManager-v0.6.5-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/LegacyAccountManager-v0.6.5-beta.1-mac-arm64.zip.sha256) |
-| Mac with Intel | [v0.6.5-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.5-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/LegacyAccountManager-v0.6.5-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/LegacyAccountManager-v0.6.5-beta.1-mac-x64.zip.sha256) |
+| Windows x64 | [v0.6.6 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.6) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
+| Mac with Apple silicon | [v0.6.6-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.6-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.6-beta.1/LegacyAccountManager-v0.6.6-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.6-beta.1/LegacyAccountManager-v0.6.6-beta.1-mac-arm64.zip.sha256) |
+| Mac with Intel | [v0.6.6-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.6-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.6-beta.1/LegacyAccountManager-v0.6.6-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.6-beta.1/LegacyAccountManager-v0.6.6-beta.1-mac-x64.zip.sha256) |
 
-Quest Helper now follows Rosie's Map clues to the hidden contacts and fights. Underworld portal rings line up with the portal lights, and auto-select skips arena quests. You can still choose them manually.
+Quest Helper now updates portal counts as you win fights and sends you back to the quest giver after the last floor. For Lost Diamonds, it tracks both B6 shacks even when a teammate clears the final portal.
 
 ## Install the Mac beta
 
@@ -22,7 +22,7 @@ Quest Helper now follows Rosie's Map clues to the hidden contacts and fights. Un
 
 The beta has an ad hoc signature and has not been notarized by Apple. If [macOS blocks the app](https://support.apple.com/en-us/102445), leave security protections enabled and [report the exact warning](#support). The app may not have created a log yet.
 
-For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.5-beta.1/BETA-TESTING.md) for things to try.
+For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.6-beta.1/BETA-TESTING.md) for things to try.
 
 ## Install on Windows
 
