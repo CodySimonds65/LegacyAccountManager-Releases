@@ -8,11 +8,11 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 | Platform | Release | Download |
 | --- | --- | --- |
-| Windows x64 | [v0.6.8 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.8) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
-| Mac with Apple silicon | [v0.6.8-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.8-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.8-beta.1/LegacyAccountManager-v0.6.8-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.8-beta.1/LegacyAccountManager-v0.6.8-beta.1-mac-arm64.zip.sha256) |
-| Mac with Intel | [v0.6.8-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.8-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.8-beta.1/LegacyAccountManager-v0.6.8-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.8-beta.1/LegacyAccountManager-v0.6.8-beta.1-mac-x64.zip.sha256) |
+| Windows x64 | [v0.6.9 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.9) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
+| Mac with Apple silicon | [v0.6.9-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.9-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.9-beta.1/LegacyAccountManager-v0.6.9-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.9-beta.1/LegacyAccountManager-v0.6.9-beta.1-mac-arm64.zip.sha256) |
+| Mac with Intel | [v0.6.9-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.9-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.9-beta.1/LegacyAccountManager-v0.6.9-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.9-beta.1/LegacyAccountManager-v0.6.9-beta.1-mac-x64.zip.sha256) |
 
-**New in v0.6.8** — Install **Screen Marker** to draw on the game. Party Sync, Badge Hunter and World Atlas have distinct sidebar icons. Open **Atlas → Routes** to share Bear Invasion 3 discoveries across accounts on this device.
+**New in v0.6.9** — The Bear Invasion 3 map now fills in as you explore, because the game changed the maze. Old BI3 finds are cleared once. XP calc lists every arena and dungeon, and speedruns cover all ten arenas.
 
 ## Install the Mac beta
 
@@ -22,7 +22,7 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 The beta has an ad hoc signature and has not been notarized by Apple. If [macOS blocks the app](https://support.apple.com/en-us/102445), leave security protections enabled and [report the exact warning](#support). The app may not have created a log yet.
 
-For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.8-beta.1/BETA-TESTING.md) for things to try.
+For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.9-beta.1/BETA-TESTING.md) for things to try.
 
 ## Install on Windows
 
