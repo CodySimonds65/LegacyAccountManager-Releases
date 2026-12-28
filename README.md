@@ -8,11 +8,13 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 | Platform | Release | Download |
 | --- | --- | --- |
-| Windows x64 | [v0.6.10 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.10) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
-| Mac with Apple silicon | [v0.6.10-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.10-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.10-beta.1/LegacyAccountManager-v0.6.10-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.10-beta.1/LegacyAccountManager-v0.6.10-beta.1-mac-arm64.zip.sha256) |
-| Mac with Intel | [v0.6.10-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.10-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.10-beta.1/LegacyAccountManager-v0.6.10-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.10-beta.1/LegacyAccountManager-v0.6.10-beta.1-mac-x64.zip.sha256) |
+| Windows x64 | [v0.6.11 · Stable](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.11) | [Windows downloads](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/latest) |
+| Mac with Apple silicon | [v0.6.11-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.11-beta.1) | [Apple silicon ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.11-beta.1/LegacyAccountManager-v0.6.11-beta.1-mac-arm64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.11-beta.1/LegacyAccountManager-v0.6.11-beta.1-mac-arm64.zip.sha256) |
+| Mac with Intel | [v0.6.11-beta.1 · Beta](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/tag/v0.6.11-beta.1) | [Intel ZIP](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.11-beta.1/LegacyAccountManager-v0.6.11-beta.1-mac-x64.zip) · [SHA-256](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.11-beta.1/LegacyAccountManager-v0.6.11-beta.1-mac-x64.zip.sha256) |
 
-**New in v0.6.10** — Only the focused game plays sound by default. The toolbar speaker remembers the volume for each screen. Drag the title of Leaderboards, EXP per hour or Chat to move it, or hold **Alt** (**Option** on Mac) and drag inside to resize. Your layout carries over to other accounts unless you turn off sharing in Settings.
+**New in v0.6.11** — Compare time, XP and XP/hour for your last seven arena clears in **XP Tracker**. Badge Hunter estimates time to the next tier separately for each arena. When a new version is available, open **What's new** at the top right to review it and update without leaving your game first.
+
+**Game controls** — Only the focused game plays sound by default. The toolbar speaker remembers the volume for each screen. Drag the title of Leaderboards, EXP per hour or Chat to move it, or hold **Alt** (**Option** on Mac) and drag inside to resize. Your layout carries over to other accounts unless you turn off sharing in Settings.
 
 ## Install the Mac beta
 
@@ -22,7 +24,7 @@ Play [Sacred Seasons](https://sacredseason1.com/game) in separate account tabs o
 
 The beta has an ad hoc signature and has not been notarized by Apple. If [macOS blocks the app](https://support.apple.com/en-us/102445), leave security protections enabled and [report the exact warning](#support). The app may not have created a log yet.
 
-For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.10-beta.1/BETA-TESTING.md) for things to try.
+For the arena counter, quest tracking, battle history and Global chat, leave **Settings → Send live game events to tools** enabled. See the [beta testing guide](https://github.com/CodySimonds65/LegacyAccountManager-Releases/releases/download/v0.6.11-beta.1/BETA-TESTING.md) for things to try.
 
 ## Install on Windows
 
@@ -41,23 +43,23 @@ Both Windows editions require the Microsoft Edge WebView2 Runtime. GitHub’s au
 
 ## Automatic updates
 
-Legacy checks for updates at startup by default. When a compatible update is available, Legacy asks before downloading it and restarting. Restarting closes open games.
+Starting with v0.6.11, Legacy checks at launch and every 15 minutes by default. Click **What's new** at the top right to read the notes. Choose **Later** to keep playing or **Update & restart** to download and verify the update before Legacy closes your games and restarts. On older versions, use the existing update prompt once to get the new indicator.
 
 - **Windows** checks stable releases only. The Mac beta won't trigger a Windows update prompt.
-- **Mac** checks for builds that match your processor, including betas. Choose **Install and restart** or **Later**. You can also use **Settings → Check for updates** at any time or turn off **Check for updates at startup**.
+- **Mac** checks for builds that match your processor, including betas. You can also use **Settings → Check for updates** at any time or turn off **Check for updates automatically**.
 
 ## Included tools
 
 **Quest Helper** shows objectives, battle checklists and route markers. Open the in-game Quest Log to refresh a missing objective. **XP Calculator** estimates future gains. **Global chat** shows level announcements and counts unread messages.
 
-**XP Tracker** shows XP per hour and your current arena, floor and room. Rooms start at 1 on each floor. Clear **Show arena counter** to hide the counter for all accounts. Legacy remembers this setting.
+**XP Tracker** shows XP per hour and your current arena, floor and room. Rooms start at 1 on each floor. Clear **Show arena counter** to hide the counter for all accounts. Legacy remembers this setting. With live events enabled, each account also shows its seven most recent arena clears, including time from the first battle to exit, XP gained and XP/hour. Choose **Runs** in the game's **EXP per hour** title bar to move the run table to the bottom center.
 
 On Windows, open the wrench menu and select **Plugin hub**. On Mac, select **Plugins** in the top bar. Choose **Install** beside a plugin to add it. Both versions install Badge Hunter by default. You can disable or remove it.
 
 | Plugin | What you can do |
 | --- | --- |
 | Party Sync | Compare each open account’s map, dungeon floor and battle credit. |
-| Badge Hunter | Check requirements and unclaimed rewards. With live events enabled, progress refreshes after arena clears and every 30 seconds. Claim rewards in the game. |
+| Badge Hunter | Check requirements and unclaimed rewards. With live events enabled, progress refreshes after arena clears and every 30 seconds. Time to the next tier uses timed clears for that account and arena. Claim rewards in the game. |
 | World Atlas | Explore maps and plan arena routes. Turn on **Share BI3 discoveries across accounts** to combine rooms, exits and enemy HP. Turn it off to restore individual maps. |
 | Screen Marker | Open **Marks → + New marker** and draw a box, dot or line. Press **Enter** to save or **Esc** to cancel. Toggle each saved marker in the list. |
 
